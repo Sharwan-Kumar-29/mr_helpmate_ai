@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# VS Code Settings
+.vscode/
+
+# ChromaDB Storage
+chroma_db/
+
+# Generated Data
+data/extracted_text/
+data/cleaned_text/
+data/chunked_data/
+data/embeddings/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
